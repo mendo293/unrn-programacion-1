@@ -1,0 +1,30 @@
+Ejercicio 2 - Leer cOdigo y explicarlo
+
+Este ejercicio no es para programar. Lean el codigo y escriban una explicación de que hace.
+
+linea = " mara ; programacion ; 8 "
+
+partes = linea.split(";")
+nombre = partes[0].strip().capitalize()
+materia = partes[1].strip().capitalize()
+nota_texto = partes[2].strip()
+
+if nota_texto.isnumeric():
+    nota = int(nota_texto)
+    print(f"{nombre} cursa {materia} y obtuvo {nota}")
+else:
+    print("La nota no es valida")
+
+Para orientar la explicacion:
+
+1)Qué queda guardado en partes?
+En la variable "partes" queda guardada una lista con tres elementos de tipo texto, que se separaron usando el ";". La lista se vería así: [" mara ", " programacion ", " 8 "]. Conservan los espacios que tenían de un principiop.
+
+2)Por qué se usa strip antes de capitalize?
+Porque el capitalize convierte en mayúscula solamente la primera letra del texto. Si no usamos strip primero, el primer carácter sería un espacio en blanco y capitalize no haría nada visible. Al meter el strip primero, borramos los espacios del principio, la primera letra real pasa a estar al comienzo del texto y capitalize la puede pasar a mayúscula.
+
+3) Qué dato se está validando antes de convertirlo?
+Se está validando la variable "nota_texto", que tiene el texto "8", usando el método isnumeric. Esto se hace para verificar que realmente sea un número antes de pasarlo a entero con int y evitar que el programa falle si venia una letra.
+
+4)Qué imprimiría el programa si en lugar de 8 viniera ocho?
+Si viniera el texto "ocho", el método isnumeric daría como resultado falso porque son letras y no números. Entonces el programa entraría por el bloque del "else" e imprime en pantalla el mensaje "La nota no es valida".

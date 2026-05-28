@@ -1,0 +1,14 @@
+Ejercicio 1 - Algunas preguntas
+
+1. ¿Por qué es importante validar los datos que ingresa un usuario?
+Es importante porque los usuarios pueden equivocarse o escribir cualquier cosa. Si no lo validamos, el programa puede intentar hacer cosas "raras" con datos incorrectos y terminar rompiéndose (dar un error). Por ejemplo: si el programa espera un número para hacer una cuenta y el usuario escribe texto, se va a colgar si no lo revisamos antes.
+
+2. ¿Qué hace strip y en qué se diferencia de split?
+El strip se usa para limpiar una cadena de texto, sacando todos los espacios en blanco que estén de más al principio y al final. 
+En cambio, split sirve para cortar o dividir una cadena de texto en varias partes y meterlas adentro de una lista. Para dividir el texto, usa un separador que nosotros le digamos (como un espacio, una coma, etc).
+
+3. ¿Para qué puede servir count cuando una línea tiene datos separados por comas o por punto y coma?
+Sirve para contar cuántas "," o ";" hay en esa línea de texto. Esto sirve para saber si la línea viene con todos los datos completos. Por ejemplo: si sabemos que un registro tiene que tener 3 datos separados por comas, tendríamos que contar 2 comas. Si hay más o menos, ya sabemos que la línea viene con errores antes de intentar separarla.
+
+4. ¿Qué problema pueden traer los espacios de más al principio o al final de un dato?
+Pueden causar varios problemas. Uno es que las comparaciones de texto fallen: para el programa "manzana" y " manzana " son cosas totalmente distintas. También nos pueden arruinar las validaciones numéricas, porque métodos como isnumeric van a dar falso si el texto tiene espacios, y si intentamos convertirlo a número directamente el programa va a tirar un error.
