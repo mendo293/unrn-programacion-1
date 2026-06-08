@@ -1,0 +1,7 @@
+Listas: Conjunto de datos mutables que almacenan elementos, en una misma variable. Por ejemplo: listas de compras del supermercado.
+
+Tuplas: Conjunto de datos que almacenan contenido inmutable (a diferencia de las listas) en una misma variable. Por ejemplo, pueden utilizarse para definir coordenadas o ubicaciones.
+
+Conjunto: Estructura modificables sin un orden importante de datos que, a diferencia de las tuplas y las listas, deben ser únicos dentro de su variable. Por ejemplo, puede utilizarse como filtro de seguridad si un nombre de usuario ya se encuentra registrado (o no) en una página.
+
+Diccionario: Conjunto de datos que permite almacenar información en pares de clave=>valor. Son elementos ordenados, mutables, y sus claves deben ser únicas. Pueden utilizarse, literalmente, para almacenar palabras con sus definiciones, tal y como funciona un diccionario.
